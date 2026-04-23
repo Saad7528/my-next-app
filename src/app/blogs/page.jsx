@@ -100,8 +100,8 @@ const Blogs = () => {
         <div>
                 {
                     blogs.map(blog => <div key={blog.id}>
-                        <h1 className='text-3xl font-bold'>{blog.title}</h1>
-                        <Link href={"/"}>Show Details</Link>
+                        <h1 className='text-3xl font-bold mt-10'>{blog.title}</h1>
+                        <Link href={`/blogs/${blog.id}`}>Show Details</Link>
                     </div>)
                 }
         </div>
