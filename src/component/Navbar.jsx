@@ -6,7 +6,6 @@ import { usePathname } from "next/navigation";
 const Navbar = () => {
 
     const pathname = usePathname();
-    console.log("path name", pathname);
 
     const links = <>
     <li><Link className={pathname === "/" ? 'text-blue-400' : '' } href={"/"}>Home</Link></li>
